@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# singh_react_testing
-Testing with Vitest
-=======
 # React Shopping Cart Testing Project
 
 **Repository:** `singh_react_testing`  
@@ -105,6 +101,3 @@ All metrics exceed the required **80% coverage** threshold.
 I designed the test suite to validate both the utility functions and the React component behavior of the shopping cart application. The utility functions were tested using Vitest to ensure correctness, precision, and edge-case handling. Each function was grouped under `describe` blocks, with assertions like `toBe`, `toEqual`, and `toBeCloseTo` verifying subtotal, discount tiers (49.99, 50, 100), tax, and total calculations.  
 
 For the React component, I used React Testing Library and `userEvent` to simulate realistic interactions such as adding, removing, updating, and clearing items. These integration tests verified that UI updates and computed totals remained consistent. The overall coverage exceeded **90%**, confirming the reliability of both logic and interface. This project helped me understand how well-structured unit and integration testing improves code confidence, readability, and long-term maintainability.
-
----
->>>>>>> 8c61ecf (Final commit: React Testing Project with coverage and documentation)
